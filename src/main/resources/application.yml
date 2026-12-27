@@ -1,0 +1,35 @@
+server:
+  #  port: 7071
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+      enabled: true
+
+spring:
+  application:
+    name: mcp-server-weixin
+  main:
+    banner-mode: off
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: ${spring.application.name}
+        version: 1.0.0
+
+weixin:
+  api:
+    original_id: gh_984c1374e366
+    app-id: wx4b4fa4f3d9f8e687
+    app-secret: bd68bb8620e5416da313a9252ae50979
+    template_id: ulNv9ZCvUiA2j-STxkft4piKvxPwDX3gX3-C4-nuwoc
+    touser: ow-rc3F7q7yKEx0o5kZEwxZw-Sns
+
+logging:
+  pattern:
+    console:
+  file:
+    name: data/log/${spring.application.name}.log
+
+
